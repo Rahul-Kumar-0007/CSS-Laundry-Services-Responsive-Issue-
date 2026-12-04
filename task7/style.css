@@ -1,0 +1,251 @@
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #526b85;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    height: 12vh;
+    padding: 0 4vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 2vw;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #687d91;
+    font-size: 1vw;
+}
+
+.nav-links a:hover {
+    color: #27b7bd;
+}
+
+.username {
+    padding: 1vh 1.5vw;
+    color: #27b7bd;
+    background-color: #f0fbfa;
+    border-radius: 5px;
+    font-size: 1vw;
+}
+
+/* Hero Section */
+.hero {
+    width: 100%;
+    height: 88vh;
+    padding: 5vh 7vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3vw;
+}
+
+/* Left Content */
+.hero-left {
+    width: 55%;
+}
+
+.hero-left h1 {
+    color: #7189a5;
+    font-size: 3vw;
+    line-height: 1.4;
+    margin-bottom: 3vh;
+}
+
+.hero-left h1 span {
+    color: #27b7bd;
+}
+
+.hero-left p {
+    width: 90%;
+    font-size: 1.1vw;
+    line-height: 1.8;
+    color: #777777;
+    margin-bottom: 4vh;
+}
+
+.hero-left button {
+    padding: 2.5vh 3.5vw;
+    background-color: #27b7bd;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1vw;
+    cursor: pointer;
+}
+
+.hero-left button:hover {
+    background-color: #159ba3;
+}
+
+/* Right Image */
+.hero-right {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-right img {
+    width: 100%;
+    max-height: 60vh;
+    object-fit: contain;
+}
+
+/* Tablet View */
+@media screen and (max-width: 1024px) and (min-width: 601px) {
+
+    .navbar {
+        height: 10vh;
+        padding: 0 4vw;
+    }
+
+    .logo {
+        font-size: 3vw;
+    }
+
+    .nav-links {
+        gap: 1.5vw;
+    }
+
+    .nav-links a {
+        font-size: 1.5vw;
+    }
+
+    .username {
+        font-size: 1.4vw;
+        padding: 1vh 1.5vw;
+    }
+
+    .hero {
+        height: 90vh;
+        padding: 4vh 5vw;
+        gap: 2vw;
+    }
+
+    .hero-left {
+        width: 55%;
+    }
+
+    .hero-left h1 {
+        font-size: 3.2vw;
+        line-height: 1.4;
+    }
+
+    .hero-left p {
+        font-size: 1.7vw;
+    }
+
+    .hero-left button {
+        font-size: 1.5vw;
+        padding: 2vh 3vw;
+    }
+
+    .hero-right {
+        width: 42%;
+    }
+
+    .hero-right img {
+        width: 100%;
+        max-height: 40vh;
+    }
+}
+
+/* Mobile View */
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .navbar {
+        height: 10vh;
+        padding: 0 5vw;
+        justify-content: space-between;
+    }
+
+    .logo {
+        font-size: 6vw;
+    }
+
+    /* Hide navigation links on mobile */
+    .nav-links {
+        display: none;
+    }
+
+    .username {
+        font-size: 3.5vw;
+        padding: 1.5vh 3vw;
+    }
+
+    /* Stack hero elements vertically */
+    .hero {
+        width: 100%;
+        height: auto;
+        min-height: 90vh;
+        padding: 4vh 5vw;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 0;
+    }
+
+    .hero-left {
+        width: 100%;
+    }
+
+    .hero-left h1 {
+        font-size: 6vw;
+        line-height: 1.4;
+        margin-bottom: 2vh;
+    }
+
+    .hero-left p {
+        width: 100%;
+        font-size: 3.5vw;
+        line-height: 1.6;
+        margin-bottom: 3vh;
+    }
+
+    .hero-left button {
+        padding: 2vh 5vw;
+        font-size: 3.5vw;
+        border-radius: 12px;
+        margin-bottom: 4vh;
+    }
+
+    .hero-right {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-right img {
+        width: 85%;
+        max-height: 40vh;
+        object-fit: contain;
+    }
+}
